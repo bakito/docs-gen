@@ -1,6 +1,6 @@
 module github.com/bakito/docs-gen
 
-go 1.26.4
+go 1.26.12
 
 require github.com/spf13/cobra v1.10.2
 
