@@ -15,7 +15,7 @@ Available Commands:
   version     Print version information
 
 Flags:
-  -h, --help   help for testcli
+  -h, --help[=true|false]   help for testcli
 
 Use "testcli [command] --help" for more information about a command.
 ```
